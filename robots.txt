@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tildus20060703-ship-it.github.io/murom/sitemap.xml
